@@ -1,3 +1,9 @@
+aic8800-milkv-modules-duos (1.1.1+7.0.9+qkj3) noble; urgency=medium
+
+  * Rebuild against 7.0.9-qkj3
+
+ -- Julie Hill <queenkjuul@pm.me>  Wed, 09 Dec 2026 14:35:43 +0000
+
 aic8800-milkv-modules-duos (1.1.1+7.0.6+qkj1) noble; urgency=medium
 
   * Rebuild against 7.0.6-qkj1
