@@ -1,3 +1,27 @@
+milkv-linux (7.0.9+qkj3~duos) noble; urgency=medium
+
+  * 7.0.9+qkj3 for Milk-V Duo S
+
+ -- Julie Hill <queenkjuul@pm.me>  Wed, 09 Dec 2026 12:56:22 +0000
+
+milkv-linux (7.0.9+qkj3~duo256m) noble; urgency=high
+
+  * Fix dirty source package with x86_64 artifacts
+
+ -- Julie Hill <queenkjuul@pm.me>  Wed, 09 Dec 2026 06:42:45 +0000
+
+milkv-linux (7.0.9+qkj2~duo256m) noble; urgency=high
+
+  * Fix bad device tree link path
+
+ -- Julie Hill <queenkjuul@pm.me>  Tue, 08 Dec 2026 15:14:22 +0000
+
+milkv-linux (7.0.9+qkj1~duo256m) noble; urgency=medium
+
+  * 7.0.9 for Duo S
+
+ -- Julie Hill <queenkjuul@pm.me>  Tue, 12 May 2026 04:11:23 +0000
+
 milkv-linux (7.0.6+qkj1~duos) noble; urgency=medium
 
   * 7.0.6 for Duo S

@@ -58,7 +58,10 @@ override_dh_auto_install:
 	mkimage -f milkv-$(BOARD).its debian/$(IMG_PKG)/boot/boot.sd-$(KERNELRELEASE)
 
 	mkdir -p debian/$(IMG_PKG)/lib/firmware/$(KERNELRELEASE)
-	cp linux/arch/riscv/boot/dts/sophgo/$(FDT_SRC) debian/$(IMG_PKG)/lib/firmware/$(KERNELRELEASE)/$(FDT_TGT)
+	install -m 644 linux/arch/riscv/boot/dts/sophgo/$(FDT_SRC) debian/$(IMG_PKG)/lib/firmware/$(KERNELRELEASE)/$(FDT_SRC)
+	mkdir -p debian/$(IMG_PKG)/lib/firmware/$(KERNELRELEASE)/sophgo
+	ln -sf $(FDT_SRC) debian/$(IMG_PKG)/lib/firmware/$(KERNELRELEASE)/$(FDT_TGT)
+	ln -sf ../$(FDT_SRC) debian/$(IMG_PKG)/lib/firmware/$(KERNELRELEASE)/sophgo/$(FDT_SRC)
 
 	$(MAKE) -C $(SRC) LOCALVERSION="" KERNELRELEASE=$(KERNELRELEASE) INSTALL_MOD_PATH=$(INSTALL_MOD_PATH) modules_install
 	rm -f $(CURDIR)/debian/$(IMG_PKG)/lib/modules/$(KERNELRELEASE)/build
