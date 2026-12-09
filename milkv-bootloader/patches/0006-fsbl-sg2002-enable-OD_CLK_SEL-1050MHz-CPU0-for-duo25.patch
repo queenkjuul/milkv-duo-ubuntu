@@ -1,7 +1,7 @@
 From 5c1c5e0e01371b7255fa183cbfeaab844740706f Mon Sep 17 00:00:00 2001
 From: queenkjuul <queenkjuul@pm.me>
 Date: Tue, 28 Apr 2026 08:26:54 +0000
-Subject: [PATCH 6/7] fsbl: sg2002: enable OD_CLK_SEL (1050MHz CPU0) for
+Subject: [PATCH 06/10] fsbl: sg2002: enable OD_CLK_SEL (1050MHz CPU0) for
  duo256m
 
 ---

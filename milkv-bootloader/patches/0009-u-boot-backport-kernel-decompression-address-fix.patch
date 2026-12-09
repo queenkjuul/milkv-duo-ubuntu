@@ -1,0 +1,49 @@
+From 2b28de58a5488478024ab489cdaa1bc8cb698eb7 Mon Sep 17 00:00:00 2001
+From: queenkjuul <queenkjuul@pm.me>
+Date: Thu, 3 Dec 2026 11:53:31 +0000
+Subject: [PATCH 09/10] u-boot: backport kernel decompression address fix
+
+Backporting a bugfix from Lukasz Sobala's port of
+these changes to the Armbian build system:
+
+https://github.com/lukaszsobala/build/blob/main/patch/u-boot/u-boot-sophgo-sg200x/0001-cvitek-cv181x-enable-distroboot.patch
+
+This should allow use of compressed kernels.
+---
+ u-boot-2021.10/include/configs/cv180x-asic.h | 4 ++--
+ u-boot-2021.10/include/configs/cv181x-asic.h | 4 ++--
+ 2 files changed, 4 insertions(+), 4 deletions(-)
+
+diff --git a/u-boot-2021.10/include/configs/cv180x-asic.h b/u-boot-2021.10/include/configs/cv180x-asic.h
+index 7980284e8..ab26c1e22 100644
+--- a/u-boot-2021.10/include/configs/cv180x-asic.h
++++ b/u-boot-2021.10/include/configs/cv180x-asic.h
+@@ -265,8 +265,8 @@
+     "pxefile_addr_r=0x81400000\0" \
+     "scriptaddr=0x81500000\0" \
+     "ramdisk_addr_r=0x82000000\0" \
+-		"kernel_comp_addr_r=" __stringify(CVIMMAP_UIMAG_ADDR) "\0" \
+-		"kernel_comp_size=" __stringify(CVIMMAP_UIMAG_SIZE) "\0" \
++		"kernel_comp_addr_r=0x88000000\0" \
++		"kernel_comp_size=0x1000000\0" \
+     "fdtfile=" FDT_NO ".dtb\0" \
+ 		PARTS_OFFSET
+ 
+diff --git a/u-boot-2021.10/include/configs/cv181x-asic.h b/u-boot-2021.10/include/configs/cv181x-asic.h
+index 9e3b87f38..7896f8096 100644
+--- a/u-boot-2021.10/include/configs/cv181x-asic.h
++++ b/u-boot-2021.10/include/configs/cv181x-asic.h
+@@ -278,8 +278,8 @@
+ 		"pxefile_addr_r=0x82400000\0" \
+ 		"scriptaddr=0x82500000\0" \
+ 		"ramdisk_addr_r=0x84000000\0" \
+-		"kernel_comp_addr_r=" __stringify(CVIMMAP_UIMAG_ADDR) "\0" \
+-		"kernel_comp_size=" __stringify(CVIMMAP_UIMAG_SIZE) "\0" \
++		"kernel_comp_addr_r=0x88000000\0" \
++		"kernel_comp_size=0x1000000\0" \
+ 		"fdtfile=" FDT_NO ".dtb\0" \
+ 		PARTS_OFFSET \
+ 		BOOTENV
+-- 
+2.34.1
+

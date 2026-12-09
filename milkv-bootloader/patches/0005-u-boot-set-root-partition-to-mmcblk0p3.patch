@@ -1,7 +1,7 @@
 From 287a296923c9c07ef2668495a8d20f7062bbe084 Mon Sep 17 00:00:00 2001
 From: queenkjuul <queenkjuul@pm.me>
 Date: Wed, 22 Apr 2026 23:30:02 +0000
-Subject: [PATCH 5/7] u-boot: set root partition to mmcblk0p3
+Subject: [PATCH 05/10] u-boot: set root partition to mmcblk0p3
 
 ---
  u-boot-2021.10/include/configs/cv180x-asic.h | 2 +-

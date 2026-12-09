@@ -1,0 +1,21 @@
+From 2f114a95ccdbb2ce7d8349cae31eed9329ab79a8 Mon Sep 17 00:00:00 2001
+From: queenkjuul <queenkjuul@pm.me>
+Date: Thu, 3 Dec 2026 12:04:25 +0000
+Subject: [PATCH 10/10] fsbl: cv1800b: enable OD_CLK_SEL (1050MHz CPU0) for duo
+
+---
+ .../cv1800b_milkv_duo_musl_riscv64_sd_defconfig                  | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/build/boards/cv180x/cv1800b_milkv_duo_musl_riscv64_sd/cv1800b_milkv_duo_musl_riscv64_sd_defconfig b/build/boards/cv180x/cv1800b_milkv_duo_musl_riscv64_sd/cv1800b_milkv_duo_musl_riscv64_sd_defconfig
+index 3426e75da..a1d038280 100644
+--- a/build/boards/cv180x/cv1800b_milkv_duo_musl_riscv64_sd/cv1800b_milkv_duo_musl_riscv64_sd_defconfig
++++ b/build/boards/cv180x/cv1800b_milkv_duo_musl_riscv64_sd/cv1800b_milkv_duo_musl_riscv64_sd_defconfig
+@@ -22,3 +22,4 @@ CONFIG_BUILDROOT_FS=y
+ CONFIG_ENABLE_FREERTOS=y
+ CONFIG_ENABLE_RTOS_DUMP_PRINT=y
+ CONFIG_DUMP_PRINT_SZ_IDX=17
++CONFIG_OD_CLK_SEL=y
+-- 
+2.34.1
+
